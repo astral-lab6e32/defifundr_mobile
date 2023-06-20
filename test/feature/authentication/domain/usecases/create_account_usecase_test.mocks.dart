@@ -7,6 +7,10 @@ import 'dart:async' as _i4;
 
 import 'package:dartz/dartz.dart' as _i2;
 import 'package:defiraiser_mobile/core/network/api_error.dart' as _i5;
+import 'package:defiraiser_mobile/features/authentication/domain/entities/base_entity/base_entity.dart'
+    as _i8;
+import 'package:defiraiser_mobile/features/authentication/domain/entities/login_entity/login_response_entity.dart'
+    as _i7;
 import 'package:defiraiser_mobile/features/authentication/domain/entities/register_entity/create_account_response.dart'
     as _i6;
 import 'package:defiraiser_mobile/features/authentication/domain/repositories/authentication_repository.dart'
@@ -48,6 +52,7 @@ class MockAuthenticationRepository extends _i1.Mock
       createAccount({
     required String? username,
     required String? email,
+    required String? password,
   }) =>
           (super.noSuchMethod(
             Invocation.method(
@@ -56,6 +61,7 @@ class MockAuthenticationRepository extends _i1.Mock
               {
                 #username: username,
                 #email: email,
+                #password: password,
               },
             ),
             returnValue: _i4.Future<
@@ -68,8 +74,132 @@ class MockAuthenticationRepository extends _i1.Mock
                 {
                   #username: username,
                   #email: email,
+                  #password: password,
                 },
               ),
             )),
           ) as _i4.Future<_i2.Either<_i5.ApiError, _i6.CreateAccountResponse>>);
+  @override
+  _i4.Future<_i2.Either<_i5.ApiError, _i7.LoginResponse>> login({
+    required String? username,
+    required String? password,
+  }) =>
+      (super.noSuchMethod(
+        Invocation.method(
+          #login,
+          [],
+          {
+            #username: username,
+            #password: password,
+          },
+        ),
+        returnValue:
+            _i4.Future<_i2.Either<_i5.ApiError, _i7.LoginResponse>>.value(
+                _FakeEither_0<_i5.ApiError, _i7.LoginResponse>(
+          this,
+          Invocation.method(
+            #login,
+            [],
+            {
+              #username: username,
+              #password: password,
+            },
+          ),
+        )),
+      ) as _i4.Future<_i2.Either<_i5.ApiError, _i7.LoginResponse>>);
+  @override
+  _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>> verifyOtp({
+    required String? username,
+    required String? otpCode,
+  }) =>
+      (super.noSuchMethod(
+        Invocation.method(
+          #verifyOtp,
+          [],
+          {
+            #username: username,
+            #otpCode: otpCode,
+          },
+        ),
+        returnValue: _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>>.value(
+            _FakeEither_0<_i5.ApiError, _i8.BaseEntity>(
+          this,
+          Invocation.method(
+            #verifyOtp,
+            [],
+            {
+              #username: username,
+              #otpCode: otpCode,
+            },
+          ),
+        )),
+      ) as _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>>);
+  @override
+  _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>> resendOTP(
+          {required String? userId}) =>
+      (super.noSuchMethod(
+        Invocation.method(
+          #resendOTP,
+          [],
+          {#userId: userId},
+        ),
+        returnValue: _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>>.value(
+            _FakeEither_0<_i5.ApiError, _i8.BaseEntity>(
+          this,
+          Invocation.method(
+            #resendOTP,
+            [],
+            {#userId: userId},
+          ),
+        )),
+      ) as _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>>);
+  @override
+  _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>> resetPassword(
+          {required String? username}) =>
+      (super.noSuchMethod(
+        Invocation.method(
+          #resetPassword,
+          [],
+          {#username: username},
+        ),
+        returnValue: _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>>.value(
+            _FakeEither_0<_i5.ApiError, _i8.BaseEntity>(
+          this,
+          Invocation.method(
+            #resetPassword,
+            [],
+            {#username: username},
+          ),
+        )),
+      ) as _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>>);
+  @override
+  _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>> verifyPasswordResetCode({
+    required String? username,
+    required String? otpCode,
+    required String? password,
+  }) =>
+      (super.noSuchMethod(
+        Invocation.method(
+          #verifyPasswordResetCode,
+          [],
+          {
+            #username: username,
+            #otpCode: otpCode,
+            #password: password,
+          },
+        ),
+        returnValue: _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>>.value(
+            _FakeEither_0<_i5.ApiError, _i8.BaseEntity>(
+          this,
+          Invocation.method(
+            #verifyPasswordResetCode,
+            [],
+            {
+              #username: username,
+              #otpCode: otpCode,
+              #password: password,
+            },
+          ),
+        )),
+      ) as _i4.Future<_i2.Either<_i5.ApiError, _i8.BaseEntity>>);
 }
