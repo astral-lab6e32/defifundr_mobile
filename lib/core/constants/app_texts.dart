@@ -176,4 +176,15 @@ class AppTexts {
   static String oppsDontWorry = "Ooops! don’t worry,";
   static String theProcessIsSimpler = "the process is simpler than you thought";
   static String confirmOtp = "Confirm OTP";
+
+
+  //! Select Nationality
+  static const String selectNationalityTitle = 'Select Nationality';
+  static const String selectNationalityHeader = 'Select your nationality';
+  static const String selectNationalitySubHeader = 'Tell us your nationality or where you are from to get to know how to serve you better';
+  static const String selectNationalityLabel = 'Select your nationality';
+  static const String liveInCountryOfNationality = 'I live in my country of nationality';
+  static const String selectCountryOfResidencyLabel = 'Select country of residency';
+  static const String collectCountryInfo = 'We collect your country to tailor your experience based on where you currently reside.';
+
 }
