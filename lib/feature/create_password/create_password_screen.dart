@@ -4,6 +4,7 @@ import 'package:defifundr_mobile/core/shared/textfield/app_text_field.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
+
 import '../../core/constants/app_icons.dart';
 import '../../core/constants/app_texts.dart';
 import '../../core/shared/appbar/appbar.dart';
@@ -129,7 +130,7 @@ class _CreatePasswordScreenState extends State<CreatePasswordScreen> {
           child: Column(
             children: [
               AuthHeader(
-                title: AppTexts.createAPassword,
+                title: AppTexts.resetPassword,
                 subtitle: AppTexts.addAPasswordToKeepAccountSafe,
               ),
               VerticalMargin(20),
