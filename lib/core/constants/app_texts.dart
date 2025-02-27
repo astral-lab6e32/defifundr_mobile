@@ -171,9 +171,25 @@ class AppTexts {
       "Password has been reset successfully, You can proceed to login with your new Password.";
   static String verifyOtp = "Verify OTP";
   static String resendCode = "Resend code 60secs";
+  static String passwordhasbeenresetsuccessfully =
+      'Password has been reset successfully, You can proceed to login with your new Password.';
   static String enterOtpCode =
       "Enter the OTP code sent to the email ending with";
   static String oppsDontWorry = "Ooops! don’t worry,";
   static String theProcessIsSimpler = "the process is simpler than you thought";
   static String confirmOtp = "Confirm OTP";
+
+
+  //! Select Nationality
+  static const String selectNationalityTitle = 'Select Nationality';
+  static const String selectNationalityHeader = 'Select your nationality';
+  static const String selectNationalitySubHeader = 'Tell us your nationality or where you are from to get to know how to serve you better';
+  static const String selectNationalityLabel = 'Select your nationality';
+  static const String liveInCountryOfNationality = 'I live in my country of nationality';
+  static const String selectCountryOfResidencyLabel = 'Select country of residency';
+  static const String collectCountryInfo = 'We collect your country to tailor your experience based on where you currently reside.';
+
+  static String nothankyou = 'No, thank you';
+  static String weNotifiedthatyourprofilewasnot =
+      "We Notified that your profile was not completed when you first created your account'";
 }
