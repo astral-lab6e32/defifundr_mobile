@@ -113,14 +113,20 @@ class _PrimaryButtonState extends State<PrimaryButton>
                 widget.hapticFeedback!();
               }
               HapticManager.lightImpact();
+
+              // Trigger spring effect (doesn't need to be awaited)
               _triggerSpringEffect();
-              _triggerShineEffect();
+
+              // Wait for shine effect to complete before proceeding
+              await _triggerShineEffect();
 
               FocusScopeNode currentFocus = FocusScope.of(context);
               if (!currentFocus.hasPrimaryFocus &&
                   currentFocus.focusedChild != null) {
                 currentFocus.unfocus();
               }
+
+              // Only call onPressed after shine effect is complete
               if (widget.onPressed != null) {
                 widget.onPressed?.call();
               }
